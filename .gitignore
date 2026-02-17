@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+target/
+dist/
+dist-ssr/
+
+# Build outputs
+src-tauri/target/
+*.exe
+*.dmg
+*.app
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Temporary files
+*.tmp
+.cache/

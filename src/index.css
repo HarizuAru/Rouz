@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #f6f6f6;
+  --neon-green: #00ff9d;
+  --amber: #ffbf00;
+  --dark-grey: #1a1a1a;
+  --light-grey: #2a2a2a;
+}
+
+* {
+  border-color: var(--light-grey);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Inter, sans-serif;
+}
+
+/* Message bubbles */
+.message-bubble-self {
+  background-color: var(--neon-green);
+  color: var(--background);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  max-width: 28rem;
+  margin-left: auto;
+}
+
+.message-bubble-peer {
+  background-color: var(--dark-grey);
+  color: var(--foreground);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  max-width: 28rem;
+  margin-right: auto;
+}
+
+/* Conversation items */
+.conversation-item {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.conversation-item:hover {
+  background-color: var(--light-grey);
+}
+
+.conversation-item-active {
+  background-color: var(--light-grey);
+  animation: glow 2s ease-in-out infinite;
+}
+
+/* Trust badges */
+.trust-badge-trusted {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--neon-green);
+  font-size: 0.875rem;
+}
+
+.trust-badge-unknown {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+/* Animations */
+@keyframes glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(0, 255, 157, 0.5);
+  }
+
+  50% {
+    box-shadow: 0 0 20px rgba(0, 255, 157, 0.8);
+  }
+}
+
+/* Scrollbar hiding */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
